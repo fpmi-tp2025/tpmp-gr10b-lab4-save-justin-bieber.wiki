@@ -1,0 +1,1 @@
+[Sql-скрипт](https://github.com/fpmi-tp2025/tpmp-gr10b-lab4-save-justin-bieber/blob/main/Tack4.1_create.sql)
